@@ -31,6 +31,13 @@ Backend engineer specializing in high-performance APIs, microservices, and real-
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/DRF-ff1709?style=flat-square&logo=django&logoColor=white)
 
+**AI & LLMs**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=graphql&logoColor=white)
+![LLM Apps](https://img.shields.io/badge/LLM_Applications-412991?style=flat-square&logo=openai&logoColor=white)
+![AI Agents](https://img.shields.io/badge/Multi--Agent_Systems-2563EB?style=flat-square&logo=autogen&logoColor=white)
+
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -72,7 +79,7 @@ Backend engineer specializing in high-performance APIs, microservices, and real-
 | **Async Processing** | Celery · RabbitMQ · background job pipelines |
 | **Auth & Security** | OAuth2 · JWT · SSO · role-based access control |
 | **Cloud Deployment** | AWS · DigitalOcean · Docker · Nginx · CI/CD |
-| **AI Integration** | LLM-powered apps · LangChain · data pipelines |
+| **AI Integration** | LLM-powered apps · LangChain · LangGraph · multi-agent workflows |
 
 ---
 
