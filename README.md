@@ -74,7 +74,7 @@ Backend engineer specializing in high-performance APIs, microservices, and real-
 
 | Domain | Specifics |
 |---|---|
-| **APIs & Microservices** | REST, GraphQL, gRPC · Go & Django/DRF · clean architecture |
+| **APIs & Microservices** | REST, GraphQL, gRPC · Go & Django/DRF/FastAPI · clean architecture |
 | **Real-Time Systems** | WebSockets · Server-Sent Events (SSE) · live data feeds |
 | **Async Processing** | Celery · RabbitMQ · background job pipelines |
 | **Auth & Security** | OAuth2 · JWT · SSO · role-based access control |
